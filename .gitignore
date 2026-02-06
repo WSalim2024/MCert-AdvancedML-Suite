@@ -1,0 +1,28 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+build/
+dist/
+
+# --- IDE Settings (PyCharm/VSCode) ---
+.idea/
+.vscode/
+*.iml
+*.xml
+
+# --- Streamlit & OS ---
+.streamlit/
+.DS_Store
+Thumbs.db
+
+# --- ML Weights & Data ---
+*.pth
+*.pt
+*.h5
+*.joblib
+*.csv
+*.json
